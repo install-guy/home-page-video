@@ -57,8 +57,8 @@
   .mk-hero-content {
     position: absolute;
     z-index: 2;
-    inset: clamp(0.8rem, 3.5cqw, 2rem) auto clamp(0.8rem, 3.2cqw, 1.8rem)
-      clamp(0.8rem, 3.5cqw, 2.8rem);
+    top: clamp(0.8rem, 3.5cqw, 2rem);
+    left: clamp(0.8rem, 3.5cqw, 2.8rem);
     width: min(56%, 540px);
     color: #fff;
     display: flex;
@@ -138,9 +138,9 @@
 
   @media (max-width: 700px) {
     .mk-hero-content {
-      inset: clamp(0.5rem, 2.4cqw, 1rem) auto clamp(0.5rem, 2.4cqw, 1rem)
-        clamp(0.5rem, 2.4cqw, 1rem);
-      width: min(66%, 420px);
+      top: clamp(0.5rem, 2.4cqw, 1rem);
+      left: clamp(0.5rem, 2.4cqw, 1rem);
+      width: min(72%, 500px);
     }
 
     .mk-hero-title,
@@ -159,24 +159,24 @@
 
     .mk-hero-btn {
       min-width: 0;
-      padding: 0.26rem 0.68rem;
-      font-size: clamp(0.62rem, 2cqw, 0.95rem);
+      padding: 0.3rem 0.78rem;
+      font-size: clamp(0.72rem, 2.5cqw, 1.08rem);
     }
   }
 
   @media (max-width: 500px) {
     .mk-hero-content {
-      width: min(74%, 340px);
+      width: min(82%, 420px);
     }
 
     .mk-hero-title {
-      font-size: clamp(0.68rem, 4.9cqw, 1.35rem);
+      font-size: clamp(0.8rem, 5.8cqw, 1.7rem);
       line-height: 0.92;
     }
 
     .mk-hero-subtitle {
       margin-top: 0.2rem;
-      font-size: clamp(0.64rem, 4.2cqw, 1.2rem);
+      font-size: clamp(0.76rem, 4.9cqw, 1.45rem);
       line-height: 0.95;
     }
 
@@ -186,8 +186,8 @@
     }
 
     .mk-hero-btn {
-      font-size: clamp(0.52rem, 2.1cqw, 0.72rem);
-      padding: 0.2rem 0.5rem;
+      font-size: clamp(0.62rem, 2.9cqw, 0.9rem);
+      padding: 0.24rem 0.58rem;
       border-radius: 5px;
     }
   }
@@ -219,15 +219,15 @@
     <div class="mk-hero-actions" aria-label="Shop actions">
       <a
         class="mk-hero-btn mk-hero-btn--orange"
-        href="https://store.hobbyetc.com/"
-        target="_blank"
+        href="https://store.hobbyetc.com/vehicles?make=1088&model=2074&page=1"
+        target="_self"
         rel="noopener noreferrer"
         >Shop The Gear</a
       >
       <a
         class="mk-hero-btn mk-hero-btn--blue"
-        href="https://store.hobbyetc.com/"
-        target="_blank"
+        href="https://store.hobbyetc.com/manufacturers?brand=1088&page=1&vehicle=2074&category=259"
+        target="_self"
         rel="noopener noreferrer"
         >Get Your Rig</a
       >
