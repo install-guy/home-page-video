@@ -1,0 +1,201 @@
+<div class="component-home-hero-container">
+<!-- Drop-in Mini Kraton hero section -->
+<style>
+  .mk-hero-video,
+  .mk-hero-video * {
+    box-sizing: border-box;
+  }
+
+  .mk-hero-video {
+    position: relative;
+    width: min(100%, 1024px);
+    max-width: 1024px;
+    overflow: hidden;
+    font-family: "Teko", "Arial Narrow", Arial, sans-serif;
+    background: #000;
+    margin: 0 auto;
+    container-type: inline-size;
+    aspect-ratio: 1280 / 550;
+  }
+
+  .mk-hero-video video {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .mk-hero-overlay {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.54) 0%,
+      rgba(0, 0, 0, 0.14) 56%,
+      rgba(0, 0, 0, 0) 100%
+    );
+  }
+
+  .mk-hero-content {
+    position: absolute;
+    z-index: 2;
+    top: clamp(0.8rem, 3.5cqw, 2rem);
+    left: clamp(0.8rem, 3.5cqw, 2.8rem);
+    width: min(56%, 540px);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .mk-hero-title,
+  .mk-hero-subtitle {
+    margin: 0;
+    text-transform: uppercase;
+    font-style: italic;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    line-height: 0.9;
+    color: #fff;
+    text-shadow:
+      -2px -2px 0 #4d62cb,
+      2px -2px 0 #4d62cb,
+      -2px 2px 0 #4d62cb,
+      2px 2px 0 #4d62cb;
+  }
+
+  .mk-hero-title {
+    font-size: 50px;
+  }
+
+  .mk-hero-subtitle {
+    margin-top: clamp(0.35rem, 1.5cqw, 1.1rem);
+    font-size: 45px;
+  }
+
+  .mk-hero-actions {
+    margin-top: clamp(0.45rem, 1.4cqw, 0.95rem);
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .mk-hero-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    padding: 0.35rem 1rem;
+    min-width: clamp(94px, 16cqw, 168px);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 30px;
+    font-style: italic;
+    font-weight: 700;
+    line-height: 1;
+    color: #fff;
+    white-space: nowrap;
+  }
+
+  .mk-hero-btn--orange {
+    background: #e27024;
+  }
+
+  .mk-hero-btn--blue {
+    background: #283a90;
+  }
+
+  @media (max-width: 900px) {
+    .mk-hero-content {
+      width: min(62%, 500px);
+    }
+
+    .mk-hero-title {
+      font-size: clamp(0.9rem, 5.3cqw, 2.45rem);
+    }
+
+    .mk-hero-subtitle {
+      font-size: clamp(0.86rem, 4.8cqw, 2.2rem);
+    }
+  }
+
+  @media (max-width: 700px) {
+    .mk-hero-content {
+      top: clamp(0.5rem, 2.4cqw, 1rem);
+      left: clamp(0.5rem, 2.4cqw, 1rem);
+      width: min(72%, 500px);
+    }
+
+    .mk-hero-title,
+    .mk-hero-subtitle {
+      text-shadow:
+        -1px -1px 0 #4d62cb,
+        1px -1px 0 #4d62cb,
+        -1px 1px 0 #4d62cb,
+        1px 1px 0 #4d62cb;
+    }
+
+    .mk-hero-actions {
+      flex-wrap: nowrap;
+      gap: 15px;
+    }
+
+    .mk-hero-btn {
+      min-width: 0;
+      padding: 0.3rem 0.78rem;
+      font-size: 28px;
+    }
+  }
+
+  @media (max-width: 500px) {
+    .mk-hero-content {
+      width: min(82%, 420px);
+    }
+
+    .mk-hero-title {
+      font-size: clamp(0.8rem, 5.8cqw, 1.7rem);
+      line-height: 0.92;
+    }
+
+    .mk-hero-subtitle {
+      margin-top: 0.2rem;
+      font-size: clamp(0.76rem, 4.9cqw, 1.45rem);
+      line-height: 0.95;
+    }
+
+    .mk-hero-actions {
+      margin-top: 0.3rem;
+      gap: 0.25rem;
+    }
+
+    .mk-hero-btn {
+      font-size: clamp(0.62rem, 4.9cqw, 0.9rem);
+      padding: 0.24rem 0.58rem;
+      border-radius: 5px;
+    }
+  }
+</style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Teko:wght@500;700&amp;display=swap" rel="stylesheet">
+
+<div class="mk-hero-video" aria-label="Mini Kraton Hero Video">
+  <video src="https://hobbyetc.my.canva.site/kraton-promo-final-website/_assets/video/35a21328cf6f7884cd8e12dc11d5756f.mp4" autoplay="" muted="" loop="" playsinline=""></video>
+
+  <div class="mk-hero-overlay" aria-hidden="true"></div>
+
+  <div class="mk-hero-content">
+    <h1 class="mk-hero-title">Mini Kraton.<br>Now Go Make Trouble</h1>
+    <p class="mk-hero-subtitle">Gobs of Gear.<br>Ships Today!</p>
+
+    <div class="mk-hero-actions" aria-label="Shop actions">
+      <a class="mk-hero-btn mk-hero-btn--orange" href="https://store.hobbyetc.com/vehicles?make=1088&amp;model=2074&amp;page=1" target="_self" rel="noopener noreferrer">Shop The Gear</a>
+      <a class="mk-hero-btn mk-hero-btn--blue" href="https://store.hobbyetc.com/manufacturers?brand=1088&amp;page=1&amp;vehicle=2074&amp;category=259" target="_self" rel="noopener noreferrer">Get Your Rig</a>
+    </div>
+  </div>
+</div>
+</div>
